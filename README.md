@@ -1,69 +1,77 @@
-# React + TypeScript + Vite
+# Mi PWA Avanzada 🚀
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Una Progressive Web App (PWA) completa con funcionalidades offline, sincronización en segundo plano y notificaciones push.
 
-Currently, two official plugins are available:
+## ✨ Características
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### ✅ Funcionalidades Implementadas
+- **📱 PWA Completa** - Instalable y funcionamiento offline
+- **💾 Formulario Offline** - Guarda datos en IndexedDB sin conexión
+- **🔄 Background Sync** - Sincronización automática al recuperar conexión
+- **🔔 Notificaciones Push** - Sistema de notificaciones con VAPID
+- **⚡ Estrategias de Cache** - Múltiples estrategias para diferentes recursos
+- **📄 Página Offline** - Experiencia offline personalizada
 
-## Expanding the ESLint configuration
+### 🛠️ Tecnologías
+- React 18 + TypeScript
+- Vite como build tool
+- IndexedDB con idb
+- Service Worker personalizado
+- Vite PWA Plugin
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🚀 Instalación y Desarrollo
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+```bash
+# Instalar dependencias
+npm install
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+# Servidor de desarrollo
+npm run dev
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+# Build de producción
+npm run build
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+# Preview del build
+npm run serve
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+🎯 Uso de la Aplicación
+Formulario Offline
+Completa el formulario con categorías
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Los datos se guardan localmente en IndexedDB
+
+En modo offline, los datos se sincronizan automáticamente al volver online
+
+Notificaciones
+Haz clic en "Activar Notificaciones"
+
+Permite los permisos del navegador
+
+Usa "Enviar Notificación de Prueba" para verificar
+
+Modo Offline
+La aplicación funciona completamente sin conexión
+
+Los datos se mantienen persistentes
+
+Página offline personalizada para rutas no cacheadas
+
+Requisitos Cumplidos
+Formulario offline con IndexedDB
+
+Background Sync API
+
+Múltiples estrategias de cache
+
+Página offline personalizada
+
+Notificaciones Push
+
+Service Worker funcional
+
+Manifest para instalación
+
+Testing en múltiples navegadores
+
+Desarrollo
+Esta PWA fue desarrollada como proyecto educativo para demostrar capacidades avanzadas de Progressive Web Apps.git
