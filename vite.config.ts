@@ -5,7 +5,7 @@ export default defineConfig({
   plugins: [react()],
   server: {
     host: '0.0.0.0',
-    port: 4173,  // ✅ Cambiado de 5173 a 4173
+    port: 4173,
     strictPort: true,
     hmr: {
       overlay: true
@@ -13,7 +13,7 @@ export default defineConfig({
   },
   preview: {
     host: '0.0.0.0',
-    port: 4173,  // ✅ Mismo puerto para consistencia
+    port: 4173,
     strictPort: true
   },
   build: {
@@ -30,6 +30,9 @@ export default defineConfig({
   },
   clearScreen: false,
   optimizeDeps: {
-    force: true  // ✅ Este force sí es válido aquí
-  }
+    force: true
+  },
+  // 🆕 CONFIGURACIÓN CRÍTICA PARA PRODUCCIÓN
+  base: './', // ✅ Rutas relativas para Netlify/GitHub Pages
+  publicDir: 'public', // ✅ Asegurar que public/ se copie tal cual
 })
